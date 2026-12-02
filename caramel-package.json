@@ -1,0 +1,9 @@
+{
+  "name": "caramel/precognition",
+  "version": "0.1.0",
+  "description": "Live validation for Caramel HTTP requests — port of Laravel Precognition. Intercepts requests with Precognition: true header and returns 422 (validation errors) or 204 (success) without executing side effects.",
+  "require": {},
+  "providers": ["caramel::precognition::PrecognitionServiceProvider"],
+  "config": "config.hpp",
+  "migrations": []
+}
